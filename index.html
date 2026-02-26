@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Martan Salonki | Kampaamo Vaasa</title>
+  <meta name="description" content="Martan Salonki – kampaamo Vaasassa. Leikkaukset, värjäykset ja muotoilut. Ajanvaraus puhelimitse tai lomakkeella. Auki ma–pe 9–17." />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Martan Salonki | Kampaamo Vaasa" />
+  <meta property="og:description" content="Kampaamo Vaasassa. Leikkaukset, värjäykset ja muotoilut. Auki maanantaista perjantaihin 9–17." />
+  <meta property="og:image" content="https://i.ibb.co/NgMJyJML/af5fd142-0bda-4c99-b025-16a22d6527d7-rw-1920.jpg" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="fi_FI" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Schema.org -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HairSalon",
+    "name": "Martan Salonki",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Teirinkatu 6",
+      "postalCode": "65350",
+      "addressLocality": "Vaasa",
+      "addressCountry": "FI"
+    },
+    "telephone": "+358400450902",
+    "email": "gabriel.mansnerus@gmail.com",
+    "openingHours": ["Mo-Fr 09:00-17:00"],
+    "sameAs": ["https://www.instagram.com/kampaamosilkline/"]
+  }
+  </script>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAVIGAATIO -->
+  <header class="site-header" role="banner">
+    <nav class="nav-container" aria-label="Päänavigaatio">
+      <a href="/" class="nav-logo" aria-label="Martan Salonki – etusivu">
+        <span class="logo-text">Martan Salonki</span>
+      </a>
+
+      <button class="hamburger" aria-label="Avaa valikko" aria-expanded="false" aria-controls="main-nav">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+
+      <ul class="nav-links" id="main-nav" role="list">
+        <li><a href="#palvelut" class="nav-link">Palvelut</a></li>
+        <li><a href="#hinnasto" class="nav-link">Hinnasto</a></li>
+        <li><a href="#meista" class="nav-link">Meistä</a></li>
+        <li><a href="#yhteystiedot" class="nav-link">Yhteystiedot</a></li>
+        <li>
+          <a href="#yhteydenotto" class="nav-cta">Varaa aika</a>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero" aria-label="Esittely">
+      <div class="hero-image-wrapper">
+        <img
+          src="https://i.ibb.co/NgMJyJML/af5fd142-0bda-4c99-b025-16a22d6527d7-rw-1920.jpg"
+          alt="Kampaaja työskentelee asiakkaan hiusten kanssa Martan Salonkissa"
+          class="hero-img"
+          fetchpriority="high"
+        />
+        <div class="hero-overlay"></div>
+      </div>
+      <div class="hero-content">
+        <p class="hero-eyebrow">Kampaamo Vaasa</p>
+        <h1 class="hero-title">Hiukset kuntoon<br /><em>ilman ylimääräistä säätöä</em></h1>
+        <p class="hero-sub">Leikkaukset, värjäykset ja muotoilut Teirinkadulla. Auki maanantaista perjantaihin 9–17.</p>
+        <div class="hero-actions">
+          <a href="#yhteydenotto" class="btn btn-primary">Varaa aika</a>
+          <a href="#hinnasto" class="btn btn-ghost">Katso hinnasto</a>
+        </div>
+      </div>
+      <div class="hero-badge" aria-hidden="true">
+        <span>Ma–Pe</span>
+        <strong>9–17</strong>
+      </div>
+    </section>
+
+    <!-- PIKAFAKTAT -->
+    <section class="quickfacts" aria-label="Perustiedot">
+      <div class="quickfacts-inner">
+        <div class="quickfact">
+          <svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/><circle cx="12" cy="9" r="2.5"/></svg>
+          <div>
+            <strong>Teirinkatu 6</strong>
+            <span>65350 Vaasa</span>
+          </div>
+        </div>
+        <div class="quickfact">
+          <svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 10.8 19.79 19.79 0 01.9 2.18 2 2 0 012.9 0h3a2 2 0 012 1.72c.127.96.36 1.903.7 2.81a2 2 0 01-.45 2.11L7.09 7.7a16 16 0 006.21 6.21l1.07-1.07a2 2 0 012.11-.45c.907.34 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+          <div>
+            <strong>040 0450902</strong>
+            <span>Soita tai tekstiviesti</span>
+          </div>
+        </div>
+        <div class="quickfact">
+          <svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          <div>
+            <strong>Ma–Pe 9–17</strong>
+            <span>Suljettu viikonloppuisin</span>
+          </div>
+        </div>
+        <div class="quickfact">
+          <svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+          <div>
+            <strong>Ajanvaraus</strong>
+            <span>Puhelin tai lomake</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PALVELUT -->
+    <section class="palvelut" id="palvelut" aria-labelledby="palvelut-title">
+      <div class="section-container">
+        <div class="section-header">
+          <p class="section-eyebrow">Mitä teemme</p>
+          <h2 id="palvelut-title" class="section-title">Palvelut</h2>
+          <p class="section-desc">Kaikki hiuspalvelut samasta paikasta. Arkinen leikkaus tai kokonainen muutos, käsittelemme molemmat samalla huolella.</p>
+        </div>
+
+        <div class="palvelut-grid">
+          <article class="palvelu-card">
+            <div class="palvelu-icon" aria-hidden="true">
+              <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M6 3l1.5 4.5L12 6l4.5 1.5L18 3"/><path d="M6 3C4 7 3 10 3 13a9 9 0 0018 0c0-3-1-6-3-10"/><path d="M12 6v10"/><path d="M9 16a3 3 0 006 0"/></svg>
+            </div>
+            <h3>Leikkaukset</h3>
+            <p>Naisten, miesten ja lasten leikkaukset. Klassinen trimmaus tai kokonaan uusi muoto. Sisältää pesun ja föönauksen.</p>
+          </article>
+
+          <article class="palvelu-card">
+            <div class="palvelu-icon" aria-hidden="true">
+              <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="12" cy="12" r="9"/><path d="M12 3v18M3 12h18"/><path d="M5.6 5.6l12.8 12.8M18.4 5.6L5.6 18.4"/></svg>
+            </div>
+            <h3>Värjäykset</h3>
+            <p>Täysvärjäys, raidoitus ja balayage. Ammoniakittomat vaihtoehdot saatavilla. Kestovärjäys myös harmaantuville hiuksille.</p>
+          </article>
+
+          <article class="palvelu-card">
+            <div class="palvelu-icon" aria-hidden="true">
+              <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78L12 21.23l8.84-8.84a5.5 5.5 0 000-7.78z"/></svg>
+            </div>
+            <h3>Hoidot</h3>
+            <p>Keratiinihoito, kosteuttavat naamiot ja hiuspohjan hoidot. Sopii kuiville, vaurioituneille tai kihartaville hiuksille.</p>
+          </article>
+
+          <article class="palvelu-card">
+            <div class="palvelu-icon" aria-hidden="true">
+              <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            </div>
+            <h3>Häät &amp; juhlat</h3>
+            <p>Morsiamen ja juhlaseurueen kampaukset. Ota yhteyttä juhlatilaisuuksia varten, sovimme aikataulun ajoissa.</p>
+          </article>
+
+          <article class="palvelu-card">
+            <div class="palvelu-icon" aria-hidden="true">
+              <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>
+            </div>
+            <h3>Konsultaatio</h3>
+            <p>Epävarma hiusvärjäyksestä tai leikkauksesta? Tule juttelemaan ennen kuin päätät. 15 minuuttia ilman ajanvarausta.</p>
+          </article>
+
+          <article class="palvelu-card">
+            <div class="palvelu-icon" aria-hidden="true">
+              <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+            </div>
+            <h3>Lahjakortit</h3>
+            <p>Lahjakortti haluamallesi summalle. Hae paikan päältä tai pyydä sähköpostilla. Voimassa 12 kuukautta.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- HINNASTO -->
+    <section class="hinnasto-section" id="hinnasto" aria-labelledby="hinnasto-title">
+      <div class="section-container">
+        <div class="section-header section-header--light">
+          <p class="section-eyebrow section-eyebrow--light">Hinnat</p>
+          <h2 id="hinnasto-title" class="section-title section-title--light">Hinnasto</h2>
+        </div>
+
+        <div class="hinnasto-grid">
+          <div class="hinnasto-kategoria">
+            <h3 class="hinnasto-kat-title">Leikkaukset</h3>
+            <table class="hinnasto-table" aria-label="Leikkausten hinnat">
+              <tbody>
+                <tr>
+                  <td>Naisten leikkaus (sis. pesu &amp; föönaus)</td>
+                  <td class="hinta">45–65 €</td>
+                </tr>
+                <tr>
+                  <td>Miesten leikkaus</td>
+                  <td class="hinta">28–35 €</td>
+                </tr>
+                <tr>
+                  <td>Lasten leikkaus (alle 12 v.)</td>
+                  <td class="hinta">22–28 €</td>
+                </tr>
+                <tr>
+                  <td>Otsatukka (trimmaus)</td>
+                  <td class="hinta">12 €</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="hinnasto-kategoria">
+            <h3 class="hinnasto-kat-title">Värjäykset</h3>
+            <table class="hinnasto-table" aria-label="Värjäysten hinnat">
+              <tbody>
+                <tr>
+                  <td>Täysvärjäys (lyhyet hiukset)</td>
+                  <td class="hinta">65 €</td>
+                </tr>
+                <tr>
+                  <td>Täysvärjäys (pitkät hiukset)</td>
+                  <td class="hinta">85–105 €</td>
+                </tr>
+                <tr>
+                  <td>Raidoitus (osittainen)</td>
+                  <td class="hinta">55–75 €</td>
+                </tr>
+                <tr>
+                  <td>Balayage</td>
+                  <td class="hinta">95–130 €</td>
+                </tr>
+                <tr>
+                  <td>Toonaus</td>
+                  <td class="hinta">35–50 €</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="hinnasto-kategoria">
+            <h3 class="hinnasto-kat-title">Hoidot &amp; muotoilu</h3>
+            <table class="hinnasto-table" aria-label="Hoitojen hinnat">
+              <tbody>
+                <tr>
+                  <td>Keratiinihoito</td>
+                  <td class="hinta">75–110 €</td>
+                </tr>
+                <tr>
+                  <td>Syväkosteuttava naamio</td>
+                  <td class="hinta">25 €</td>
+                </tr>
+                <tr>
+                  <td>Föönaus &amp; muotoilu</td>
+                  <td class="hinta">30–45 €</td>
+                </tr>
+                <tr>
+                  <td>Juhlamuotoilu</td>
+                  <td class="hinta">65–95 €</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <p class="hinnasto-note">Hinnat vaihtelevat hiusten pituuden ja tiheyden mukaan. Tarkka hinta sovitaan ennen työn aloittamista.</p>
+      </div>
+    </section>
+
+    <!-- MEISTÄ -->
+    <section class="meista" id="meista" aria-labelledby="meista-title">
+      <div class="section-container meista-layout">
+        <div class="meista-kuva-wrapper">
+          <img
+            src="https://i.ibb.co/NgMJyJML/af5fd142-0bda-4c99-b025-16a22d6527d7-rw-1920.jpg"
+            alt="Kampaaja työskentelee asiakkaalla Martan Salonkissa Vaasassa"
+            class="meista-kuva"
+            loading="lazy"
+          />
+          <div class="meista-kuva-deco" aria-hidden="true"></div>
+        </div>
+
+        <div class="meista-teksti">
+          <p class="section-eyebrow">Keitä olemme</p>
+          <h2 id="meista-title" class="section-title">Martan Salonki</h2>
+          <p>Pieni kampaamo Vaasan Teirinkadulla. Salonki on toiminut samassa paikassa vuosia, ja suurin osa asiakkaistamme tulee takaisin säännöllisesti.</p>
+          <p>Työskentelemme yhdessä kerrallaan: yksi asiakas, täysi huomio. Ei kiirettä, ei jonoa viereisellä tuolilla.</p>
+          <p>Palvelemme suomeksi ja ruotsiksi.</p>
+
+          <div class="meista-faktat">
+            <div class="meista-fakta">
+              <strong>Vaasa</strong>
+              <span>Teirinkatu 6</span>
+            </div>
+            <div class="meista-fakta">
+              <strong>Ma–Pe</strong>
+              <span>9.00–17.00</span>
+            </div>
+            <div class="meista-fakta">
+              <strong>Suomi &amp; Svenska</strong>
+              <span>Kaksi kieltä</span>
+            </div>
+          </div>
+
+          <a href="https://www.instagram.com/kampaamosilkline/" target="_blank" rel="noopener noreferrer" class="instagram-link" aria-label="Seuraa Instagramissa @kampaamosilkline">
+            <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.5" fill="currentColor"/></svg>
+            @kampaamosilkline
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- YHTEYDENOTTO -->
+    <section class="yhteydenotto" id="yhteydenotto" aria-labelledby="yhteydenotto-title">
+      <div class="section-container yhteydenotto-layout">
+
+        <div class="yhteydenotto-info">
+          <p class="section-eyebrow section-eyebrow--light">Varaa aika</p>
+          <h2 id="yhteydenotto-title" class="section-title section-title--light">Otetaan yhteyttä</h2>
+          <p class="yhteydenotto-desc">Täytä lomake, niin palaamme sinulle saman päivän aikana. Voit myös soittaa tai lähettää tekstiviestin suoraan.</p>
+
+          <div class="yhteystiedot-lista" id="yhteystiedot">
+            <a href="tel:+358400450902" class="yhteystieto-rivi" aria-label="Soita numeroon 040 0450902">
+              <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 10.8 19.79 19.79 0 01.9 2.18 2 2 0 012.9 0h3a2 2 0 012 1.72c.127.96.36 1.903.7 2.81a2 2 0 01-.45 2.11L7.09 7.7a16 16 0 006.21 6.21l1.07-1.07a2 2 0 012.11-.45c.907.34 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+              040 0450902
+            </a>
+            <a href="mailto:gabriel.mansnerus@gmail.com" class="yhteystieto-rivi" aria-label="Lähetä sähköpostia">
+              <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              gabriel.mansnerus@gmail.com
+            </a>
+            <div class="yhteystieto-rivi">
+              <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/><circle cx="12" cy="9" r="2.5"/></svg>
+              Teirinkatu 6, 65350 Vaasa
+            </div>
+            <div class="yhteystieto-rivi">
+              <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              Ma–Pe 9.00–17.00
+            </div>
+          </div>
+
+          <a href="https://www.instagram.com/kampaamosilkline/" target="_blank" rel="noopener noreferrer" class="instagram-link instagram-link--light" aria-label="Instagram @kampaamosilkline">
+            <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.5" fill="currentColor"/></svg>
+            @kampaamosilkline
+          </a>
+        </div>
+
+        <div class="lomake-wrapper">
+          <form
+            class="yhteydenotto-lomake"
+            id="contact-form"
+            action="https://formspree.io/f/LOMAKE_ID"
+            method="POST"
+            novalidate
+            aria-label="Yhteydenottolomake"
+          >
+            <div class="form-group">
+              <label for="nimi" class="form-label">Nimi <span aria-hidden="true">*</span></label>
+              <input
+                type="text"
+                id="nimi"
+                name="nimi"
+                class="form-input"
+                required
+                autocomplete="name"
+                aria-required="true"
+                placeholder="Etunimi Sukunimi"
+              />
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="puhelin" class="form-label">Puhelin</label>
+                <input
+                  type="tel"
+                  id="puhelin"
+                  name="puhelin"
+                  class="form-input"
+                  autocomplete="tel"
+                  placeholder="040 1234567"
+                />
+              </div>
+              <div class="form-group">
+                <label for="sahkoposti" class="form-label">Sähköposti</label>
+                <input
+                  type="email"
+                  id="sahkoposti"
+                  name="sahkoposti"
+                  class="form-input"
+                  autocomplete="email"
+                  placeholder="nimi@esimerkki.fi"
+                />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="palvelu" class="form-label">Mitä palvelua varaat?</label>
+              <select id="palvelu" name="palvelu" class="form-input form-select">
+                <option value="">Valitse palvelu</option>
+                <option value="leikkaus-naiset">Naisten leikkaus</option>
+                <option value="leikkaus-miehet">Miesten leikkaus</option>
+                <option value="leikkaus-lapset">Lasten leikkaus</option>
+                <option value="varjays-taysi">Täysvärjäys</option>
+                <option value="varjays-raidoitus">Raidoitus</option>
+                <option value="balayage">Balayage</option>
+                <option value="hoito">Hiushoito</option>
+                <option value="juhlakampaus">Juhlamuotoilu</option>
+                <option value="muu">Muu / En tiedä vielä</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="viesti" class="form-label">Viesti <span aria-hidden="true">*</span></label>
+              <textarea
+                id="viesti"
+                name="viesti"
+                class="form-input form-textarea"
+                required
+                aria-required="true"
+                rows="4"
+                placeholder="Kerro lyhyesti toiveistasi tai kysy lisää. Mainitse myös sinulle sopiva ajankohta."
+              ></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full" id="submit-btn">
+              <span class="btn-text">Lähetä viesti</span>
+              <span class="btn-loading" aria-hidden="true" hidden>Lähetetään...</span>
+            </button>
+
+            <div class="form-status" id="form-status" role="alert" aria-live="polite" hidden></div>
+          </form>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="logo-text logo-text--footer">Martan Salonki</span>
+        <p>Teirinkatu 6, 65350 Vaasa</p>
+      </div>
+      <div class="footer-links">
+        <a href="#palvelut">Palvelut</a>
+        <a href="#hinnasto">Hinnasto</a>
+        <a href="#meista">Meistä</a>
+        <a href="#yhteydenotto">Yhteydenotto</a>
+      </div>
+      <div class="footer-some">
+        <a href="https://www.instagram.com/kampaamosilkline/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.5" fill="currentColor"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; <span id="year"></span> Martan Salonki. Kaikki oikeudet pidätetään.</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
